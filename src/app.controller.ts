@@ -2,8 +2,7 @@ import { Controller, Get } from '@nestjs/common';
 
 @Controller()
 export class AppController {
-  @Get()
-  getHello(): string {
-    return '<b>Hello Wind!</b>';
-  }
+  @Get('/')
+  @Render('index')
+  index() {}
 }
